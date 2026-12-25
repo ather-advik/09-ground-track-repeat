@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "09-ground-track-repeat"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software; review authorship before citation."
+abstract: "Estimate days and revolutions for an orbit to repeat a rotating-body ground track."
