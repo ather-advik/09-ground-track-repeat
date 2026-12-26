@@ -29,6 +29,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 The reported pair is a numerical approximation, not a perturbed-orbit ground track. The tolerance parameter is currently accepted but does not affect the search; the denominator cap is fixed at 1000.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
