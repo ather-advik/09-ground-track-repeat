@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m ground_track_repeat "{"orbit_period_s":6000,"rotation_period_s":86400}"
+py -m ground_track_repeat '{"orbit_period_s":6000,"rotation_period_s":86400}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
